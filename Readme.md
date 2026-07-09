@@ -1,0 +1,1 @@
+Olá esse projeto vai te ensinar a como usar o Git
